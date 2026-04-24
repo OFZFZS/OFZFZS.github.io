@@ -1,7 +1,7 @@
 # Happy Island Designer
 
 Create your own at:
-https://eugeneration.github.io/HappyIslandDesigner/
+https://ofzfzs.github.io/
 
 Report bugs in the Issues tab or on the [Discord](https://discord.gg/EtaqD5H)
 
